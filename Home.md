@@ -1,14 +1,13 @@
 # INET4031 Module 2 Lab 2.
 
-In this first technical activity we are simply going to make sure that you are able to use some of tools typically used by System and Cloud Administrators.
+In this technical activity we are going to expand and build upon what we did in Lab 1.
 
 
 ## Steps
 
-- Create a GitHub account (you may have already done this)
-- Make your GitHub look professional (you may have already done this)
-- Install Git on your laptop or desktop computer.
-- Clone an instructor's GitHub repository (simple say "repo" though)
-- Create you own repo and sync code between your computer and GitHub
+- Get more familiar with the command line on your computer (Windows or Mac).
+- Write a "shell script"
+- Write and Run code using a "Notebook" style of code development too.
+- Get ever more familiar with GitHub
 
 Please look in the right hand column of this page to see the directions for each of these above steps.

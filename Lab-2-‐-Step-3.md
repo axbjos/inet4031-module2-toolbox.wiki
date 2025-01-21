@@ -29,3 +29,22 @@ View the README file by using the "more" command:
 more README.md
 ```
 
+Hit Return (Mac) or Enter (Windows) to get the command line prompt back.
+
+"more" is a command that let's you easily see what is inside a regular text file without the need to open it in an editor.
+
+The content of the README.md file is in a format called "markdown".   Use the web or ai to learn about Markdown - we will be using it a lot this semester.
+
+<img width="906" alt="Screenshot 2025-01-21 at 3 26 17 PM" src="https://github.com/user-attachments/assets/3f69f7e9-c906-49e8-92a6-fea8e9645e41" />
+
+Now let's use the Copy command to copy a file into this directory.
+
+Locate the directory of the instructor repository you clones for Lab 1 Step 4 here:  [Lab 1 Step 4](https://github.com/axbjos/inet4031-module1-introduction/wiki/Lab-1-%E2%80%90-Step-4#clone-the-module-1-repo)
+
+In the instructor's example below notice that both directories are in \Users\jaxberg. 
+
+Hopefully your situation is similar.  If it is not, consider cloning the Module 1 repo again - just make sure you are in the same directory where the Module 2 repo is cloned.
+
+<img width="901" alt="Screenshot 2025-01-21 at 3 35 13 PM" src="https://github.com/user-attachments/assets/2fd649ee-574d-4281-b1f0-d1aa081d5a0b" />
+
+

@@ -13,3 +13,26 @@ Now that you have create a new empty repository let's clone it down to your lapt
 ```
 git clone https://github.com/axbjos/inet4031-module2-lab2.git
 ```
+
+After running the git clone command you should see this.  If you don't you did something wrong and despite what you *think* you did you did something wrong.
+
+<img width="909" alt="Screenshot 2025-01-21 at 1 37 14 PM" src="https://github.com/user-attachments/assets/163a4016-6210-4314-aa9c-8a39e8ad5504" />
+
+
+Run the "ls" ("dir" on Windows) command to do a directory listing to verify your GitHub repository was cloned.
+
+```
+ls
+```
+
+OR
+
+```
+dir
+```
+
+Make sure you see the directory that was create.  When "cloning" a remote repo from GitHub, a local copy of the repo is created on your computer.  A repo is simple a directory of files on your system (with some special powers).
+
+<img width="907" alt="Screenshot 2025-01-21 at 1 41 15 PM" src="https://github.com/user-attachments/assets/8705d7a6-8eac-40e4-9fb1-67a607cf624e" />
+
+

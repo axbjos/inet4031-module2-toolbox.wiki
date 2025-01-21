@@ -1,0 +1,36 @@
+# Step 4 - Add and Commit the Files to the Respository
+
+We've copied some files to our Module 2 repo - now let's have Git track them.
+
+## Have Git Track the Changes
+
+In Step 3 we added two files to your repository.  The user-processing.py file and the list-of-users.txt file.
+
+Even though it seems like the inet4031-module2-lab2 directory is just a directory - remember it was created by Git - so it has "special powers" of a sort.
+
+Navigate the inet4031-module2-lab2 directory/repo.  Use the "cd" command to "change directory."  Then use either dir (Win) or ls (Mac) to list the files.
+
+<img width="903" alt="Screenshot 2025-01-21 at 4 05 12 PM" src="https://github.com/user-attachments/assets/b9b80cd7-9c22-47a6-8b70-7e9f228f6704" />
+
+Now let's run a couple of Git commands...
+
+First run this one:
+
+```
+git status
+```
+
+You should see something like this:
+
+<img width="899" alt="Screenshot 2025-01-21 at 4 06 18 PM" src="https://github.com/user-attachments/assets/a7bb7f3c-4448-4107-9e21-560a9bb774e1" />
+
+Since this directory is actually a Git Repository - Git (on your laptop) is tracking changes made to it.  That is the core functionality of a document repository tool like Git.
+
+Notice that Git is aware that two files have been copied into the repository - but they are not being tracked.  So let's track them:
+
+```
+git add .
+```
+
+Make sure you type in "git add ."  The "." or DOT is important.  That is Git's "wildcard."  Basically we could run git add two times - one for each file OR use a wildcard - it's like saying: "git add all the files currently not tracked so they will be tracked"
+

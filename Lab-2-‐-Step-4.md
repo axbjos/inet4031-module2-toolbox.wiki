@@ -1,4 +1,4 @@
-# Step 4 - Add and Commit the Files to the Respository
+# Step 4 - Track and Commit the Files to the Respository
 
 We've copied some files to our Module 2 repo - now let's have Git track them.
 
@@ -59,3 +59,13 @@ All Git is saying here is that it also wants to know "who" is making the commit.
 Now attempt the commit again and you should see this:
 
 <img width="893" alt="Screenshot 2025-01-21 at 4 16 53 PM" src="https://github.com/user-attachments/assets/bd72ae11-51e7-4d7f-9b3a-9c688d715794" />
+
+Run the git status command again:
+
+```
+git status
+```
+
+And you should see something like this:
+
+<img width="907" alt="Screenshot 2025-01-21 at 4 18 27 PM" src="https://github.com/user-attachments/assets/cb3ff1f3-f908-4cfe-8e13-91a1fb1bb63f" />

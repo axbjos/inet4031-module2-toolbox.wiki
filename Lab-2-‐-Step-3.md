@@ -71,4 +71,6 @@ Mac
 
 Windows
 
+![Screenshot 2025-01-21 155259](https://github.com/user-attachments/assets/345922a6-fd92-40b1-8eca-5f407f750ac6)
 
+asdf

@@ -84,7 +84,7 @@ After completing the command these two files should be in the inet4031-module2-l
 
 <img width="900" alt="Screenshot 2025-01-21 at 3 58 47 PM" src="https://github.com/user-attachments/assets/7276f98d-727a-490c-a8c1-58a54069e537" />
 
-LAB 2 - STEP 3 - SUBMISSION ITEM #3
+## LAB 2 - STEP 3 - SUBMISSION ITEM #3
 
 Submit TWO screenshots to your Submission Document.
 

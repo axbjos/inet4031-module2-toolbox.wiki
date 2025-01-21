@@ -47,4 +47,24 @@ Hopefully your situation is similar.  If it is not, consider cloning the Module 
 
 <img width="901" alt="Screenshot 2025-01-21 at 3 35 13 PM" src="https://github.com/user-attachments/assets/2fd649ee-574d-4281-b1f0-d1aa081d5a0b" />
 
+Now use either the dir (Windows) or ls (Mac) command to view the contents of the directories.
+
+When using dir/ls by itself - it will show (as we've seen) the contents of the directory you are currently in - your present working directory.  If you put a directory name after dir/ls it will show the contents of THAT directory.
+
+(Mac)
+```
+ls inet4031-module1-introduction
+```
+
+OR
+
+(Windows)
+```
+dir inet4031-module1-introduction
+
+You should see the contents of that directory:
+
+Mac
+
+<img width="902" alt="Screenshot 2025-01-21 at 3 50 29 PM" src="https://github.com/user-attachments/assets/93e0c523-098e-4121-ba15-1a9515ec96da" />
 

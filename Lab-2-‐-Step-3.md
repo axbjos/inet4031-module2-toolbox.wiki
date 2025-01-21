@@ -1,6 +1,6 @@
-# Step 4 - Add Files to Your Repo and Commit 
+# Step 4 - Add Files to Your Repo
 
-Add a file to your repository, then have Git track it locally and commit the repo change.
+Add a file to your repository.
 
 ## Copy Files Into Your Repository
 

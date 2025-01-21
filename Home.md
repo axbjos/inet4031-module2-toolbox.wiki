@@ -1,9 +1,6 @@
 # INET4031 Module 2 Lab 2.
 
-## The System Administrator's Toolbox
-
 In this technical activity we are going to expand and build upon what we did in Lab 1.
-
 
 ## Steps
 

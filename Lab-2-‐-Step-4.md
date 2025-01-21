@@ -34,3 +34,28 @@ git add .
 
 Make sure you type in "git add ."  The "." or DOT is important.  That is Git's "wildcard."  Basically we could run git add two times - one for each file OR use a wildcard - it's like saying: "git add all the files currently not tracked so they will be tracked"
 
+After typing in "git add ." you won't see anything happen.  So run:
+
+```
+git status
+```
+
+This should show that the files are now "tracked", but not yet "committed."
+
+<img width="902" alt="Screenshot 2025-01-21 at 4 10 16 PM" src="https://github.com/user-attachments/assets/73f17107-c660-44ec-93af-ffb273de6534" />
+
+So what Git is saying here is that while changes to these files are being "tracked" - the changes to the repository are not yet "committed."  For a change to be permanent from Git's perspective these changes need to be committed. 
+
+```
+git commit -m "first commit"
+```
+
+The commit command has a "switch", the -m (dash m).  The -m indicates the message to use for the commit.  In other words - Git want to also track information about why his commit is being made.  Here we just say "first commit".
+
+After typing in this command you may get an error message saying the the User and Email is not set.
+
+All Git is saying here is that it also wants to know "who" is making the commit. It will show you what commands to run.
+
+Now attempt the commit again and you should see this:
+
+<img width="893" alt="Screenshot 2025-01-21 at 4 16 53 PM" src="https://github.com/user-attachments/assets/bd72ae11-51e7-4d7f-9b3a-9c688d715794" />

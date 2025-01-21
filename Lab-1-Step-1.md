@@ -20,7 +20,7 @@ Fill out the "Create a new repository" dialog using the following as an example.
 
 <img width="1168" alt="Screenshot 2025-01-21 at 1 08 41 PM" src="https://github.com/user-attachments/assets/857be4a7-7524-499e-8c73-22194db142fa" />
 
-Upon clicking the "Create" button, the following should be displayed.
+Upon clicking the "Create" button, the following should be displayed.  If you see something different then you did not follow the directions above. Figure out how to delete the repository and start over.
 
 <img width="1184" alt="Screenshot 2025-01-21 at 1 08 59 PM" src="https://github.com/user-attachments/assets/2b08bc8e-02d3-4a26-8601-e8ef83249c8b" />
 

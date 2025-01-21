@@ -2,7 +2,7 @@
 
 Use your GitHub account to create a new repository.
 
-## LAB 1 - STEP 1 - SUBMISSION #1
+## LAB 2 - STEP 1 - SUBMISSION #1
 
 Create a new Repository in your GitHub account.
 

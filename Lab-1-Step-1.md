@@ -9,7 +9,7 @@ Create a new Repository in your GitHub account.
 The examples below are for the instructor's account. Obviously you need to do the steps using YOUR account.
 
 Click on "Repositories" and click on "New."  
-<img width="1185" alt="Screenshot 2025-01-21 at 1 06 03 PM" src="https://github.com/user-attachments/assets/350ad3e4-27ee-4f39-802c-1c68850031cf" />  
+<img width="1185" alt="Screenshot 2025-01-21 at 1 06 03 PM" src="https://github.com/user-attachments/assets/350ad3e4-27ee-4f39-802c-1c68850031cf" /><br/>
 Fill out the "Create a new repository" dialog using the following as an example.  Make sure to check the "Add a README file" box.
 \
 \

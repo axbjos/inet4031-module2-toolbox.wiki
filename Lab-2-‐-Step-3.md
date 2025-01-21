@@ -61,10 +61,14 @@ OR
 (Windows)
 ```
 dir inet4031-module1-introduction
+```
 
 You should see the contents of that directory:
 
 Mac
 
 <img width="902" alt="Screenshot 2025-01-21 at 3 50 29 PM" src="https://github.com/user-attachments/assets/93e0c523-098e-4121-ba15-1a9515ec96da" />
+
+Windows
+
 

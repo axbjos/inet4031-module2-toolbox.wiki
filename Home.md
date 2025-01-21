@@ -8,8 +8,11 @@ In this technical activity we are going to expand and build upon what we did in 
 ## Steps
 
 - Get more familiar with the command line on your computer (Windows or Mac).
-- Write a "shell script"
-- Write and Run code using a "Notebook" style of code development.
-- More GitHub
+- More Git and GitHub.
+- Install the Jupyter Notebook web-based interactive code notebook system.
+- Create and ".ipynb" Python Notebook and have it read and display files.
+- Install NodeJS so that your system can run JavaScript programs.
+- Install the Node Red Event Driven Low-Code Programming Environment for Event Driven Applications.
+
 
 Please look in the right hand column of this page to see the directions for each of these above steps.

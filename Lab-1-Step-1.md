@@ -28,6 +28,8 @@ Upon clicking the "Create" button, the following should be displayed.
 ##  
 ##  
 
+You have create a new empty repository.  The only file will be the "README" file.
+
 Locate the green "<> Code" button, click it, and then make sure "HTTPS" is selected.  Copy the link by clicking icon to the right of the URL (or highlight the text and copy).
 
 ##  

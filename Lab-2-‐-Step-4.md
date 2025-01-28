@@ -61,9 +61,13 @@ git commit -m "first commit"
 
 The commit command has a "switch", the "-m" (dash m).  The -m indicates the message to use for the commit.  In other words...Git wants to also add and track information about why this commit is being made. If this is the first time adding files to a repository, I usually just say "first commit."
 
-After typing in this command you may get an error message saying the the User and Email is not set.
+After typing in this command you may get an error message saying the the User and Email is not set like this:
 
-All Git is saying here is that it also wants to know "who" is making the commit. It will show you what commands to run.  Do what the message says
+<img width="806" alt="Screenshot 2025-01-28 at 2 15 37 PM" src="https://github.com/user-attachments/assets/33196cfe-33e8-4265-bdad-3eec9553f27e" />
+
+All Git is saying here is that it also wants to know "who" is making the commit. It will show you what commands to run.  Do what the message says and run the two commands.  Here is how the instructor did it:
+
+<img width="958" alt="Screenshot 2025-01-28 at 2 16 39 PM" src="https://github.com/user-attachments/assets/ce288563-6812-4d2e-9637-fd16e73e4d68" />
 
 Now attempt the commit again (re-run the git commit command above) and you should see this:
 

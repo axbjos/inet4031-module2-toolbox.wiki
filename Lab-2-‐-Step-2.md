@@ -1,8 +1,8 @@
 # Step 1 - Clone Your New Repo to Your Laptop
 
-Clone your new repo to your laptop.
+Now that you've created a repo online, we need to "clone" it down to your laptop.
 
-## LAB 2 - STEP 2 - SUBMISSION ITEM #2
+## Clone Your Repo
 
 Now that you have create a new empty repository let's clone it down to your laptop.
 

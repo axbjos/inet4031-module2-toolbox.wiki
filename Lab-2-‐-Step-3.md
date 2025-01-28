@@ -4,7 +4,9 @@ Add a file to your repository.
 
 ## Copy Files Into Your Repository
 
-Open up a terminal/command-line prompt and use the "cd" command to navigate to the repository directory you cloned in Step 3.
+We are going to use the command line to copy files into your newly clone repo directory.
+
+Open up a terminal/command-line prompt and use the "cd" command (cd = "change directory") to navigate to the repository directory you cloned in Step 3.
 
 <img width="895" alt="Screenshot 2025-01-21 at 3 19 11 PM" src="https://github.com/user-attachments/assets/b4814e8f-ac20-4385-b669-8da82f750c13" />
 

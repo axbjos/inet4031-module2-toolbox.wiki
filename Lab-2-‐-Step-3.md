@@ -6,18 +6,18 @@ Add a file to your repository.
 
 We are going to use the command line to copy files into your newly clone repo directory.
 
-Open up a terminal/command-line prompt and use the "cd" command (cd = "change directory") to navigate to the repository directory you cloned in Step 3.
+Open up a terminal/command-line prompt and use the "cd" command (cd = "change directory") to navigate to the repository directory you cloned in Step 2.
 
 <img width="895" alt="Screenshot 2025-01-21 at 3 19 11 PM" src="https://github.com/user-attachments/assets/b4814e8f-ac20-4385-b669-8da82f750c13" />
 
-Verify you are in the directory by running the following command (pwd: present working directory):
+Verify you are in the directory by running the "pwd" command (pwd = "show me my **present** working directory"):
 
 ```
 pwd
 ```
 <img width="902" alt="Screenshot 2025-01-21 at 3 20 50 PM" src="https://github.com/user-attachments/assets/b1c6c5d2-135e-4346-8351-ea4127c8f77a" />
 
-You should see that you are in the repo directory under your user's directory.
+Similar to the screenshots, you should now see that you are in the repo directory under your user's directory.
 
 Now use the "dir" command (Windows) or "ls" command (Mac) to view the contents of the directory:
 
@@ -33,7 +33,7 @@ more README.md
 
 Hit Return (Mac) or Enter (Windows) to get the command line prompt back.
 
-"more" is a command that let's you easily see what is inside a regular text file without the need to open it in an editor.
+"more" is a command that let's you easily see what is inside a regular text file without the need to open it in an editor.  Like "show me more."
 
 The content of the README.md file is in a format called "markdown".   Use the web or ai to learn about Markdown - we will be using it a lot this semester.
 

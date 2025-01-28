@@ -89,8 +89,36 @@ Your branch is ahead of 'origin/main' by 1 commit.
   (use "git push" to publish your local commits)
 ```
 
-So our "local" branch of code on our laptop is good, but Git is now saying that our local branch of code is "ahead" of "origin/main" by 1 commit.
+Git is now saying that our local branch of code is "ahead" of "origin/main" by 1 commit.
 
-What does that mean?
+**What does that mean?**
 
-The "origin" in this case is the repository out on GitHub.  Our local clone of the repo is has changes that the "REMOTE" repo on GitHub does not have.
+The "origin" in this case is the repository out on GitHub.  The repo we originally clone.  Our local clone of the repo now has changes that the "REMOTE" repo on GitHub does not have.
+
+Once again run the git status command:
+
+```
+git status
+```
+
+And then do a listing of the directory: ls (Mac) or dir (Windows)
+
+```
+ls
+```
+
+<img width="1182" alt="Screenshot 2025-01-27 at 6 51 24 PM" src="https://github.com/user-attachments/assets/7d030bd2-6a1a-4095-bf17-82155d5067f7" />
+
+Now open a web browser and view the repository online (make sure to refresh the page):
+
+
+<img width="1755" alt="Screenshot 2025-01-27 at 6 53 35 PM" src="https://github.com/user-attachments/assets/f4f04ba1-6b84-416f-b992-0a0ce65b5b8c" />
+
+So indeed our local repo has files being tracked that the remote repository does not.  We'll tackle that in Step 5.  For now do the following:
+
+LAB 2 - STEP 4 - SUBMISSION #4
+
+Add screenshots similar to the two above show that the local repo has files tracked that the remote repo on GitHub does not.
+
+
+

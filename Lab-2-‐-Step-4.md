@@ -32,15 +32,30 @@ Notice that Git is aware that two files have been copied into the repository - b
 git add .
 ```
 
-Make sure you type in "git add ."  The "." or DOT is important.  That is Git's "wildcard."  Basically we could run git add two times - one for each file OR use a wildcard - it's like saying: "git add all the files currently not tracked so they will be tracked"
+Make sure you type in **"git add ."**  The "." or DOT is important.  That is Git's "wildcard character."  
 
-After typing in "git add ." you won't see anything happen.  So run:
+So we could run git add two times - one for each file:
+
+```
+git add user-processing.y
+git add list-of-users.txt
+```
+
+**OR**
+
+Use the wildcard - which will add all untracked files to the local repo.
+
+```
+git add .
+```
+
+After typing in "git add ." you won't see anything happen.  So run a "git status" to see what did happen:
 
 ```
 git status
 ```
 
-This should show that the files are now "tracked", but not yet "committed."
+This should show that the files are now "tracked."  But we are not done yet!  The files were added to the repo, but now these changes need to be "committed."
 
 <img width="902" alt="Screenshot 2025-01-21 at 4 10 16 PM" src="https://github.com/user-attachments/assets/73f17107-c660-44ec-93af-ffb273de6534" />
 

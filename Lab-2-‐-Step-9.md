@@ -1,4 +1,4 @@
-# Add the .ipynb File to our GitHub Repository
+# Add the .ipynb File to Your Module 2 GitHub Repository
 
 We used Jupyter to create a new .ipynb file.  So our repo directory has a new file in it. Let's add, commit, and push the change.
 

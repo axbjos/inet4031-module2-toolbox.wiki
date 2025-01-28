@@ -30,7 +30,9 @@ The preferred style of code development for GEMS users is Jupyter Notebooks - bo
 
 We are going to install the "Lab" version of project Jupyter on our laptops.
 
-Jupyter is a browser-based system (the "py" means Python).  In this Lab it will be installed by using the Python Interactive Package manager (PIP).
+Jupyter is a browser-based application similar to Node-Red.  
+
+In this Lab it will be installed by using the Python Interactive Package manager (PIP).  There are other ways to do it, but we're going to use PIP.
 
 Before we get into PIP though - let's review what we did with the JavaScript derived NodeJS and Node-Red as some background...
 
@@ -52,7 +54,7 @@ npm -> "Node Package Manager"
 
 [Node Package Manager](https://www.npmjs.com/)
 
-"npm" is a command-line tool for managing NodeJS modules, packages, and applications.
+"npm" is a command-line tool for managing NodeJS modules, packages, and applications.  The command above went out to the web and automatically downloaded and installed the code necessary to run Node-Red on NodeJS.
 
 We refer to a tool like "npm" as a "package manager."  Say it with me: "Package Manager"
 
@@ -60,7 +62,7 @@ Go to the "npm" web site by clicking on the link above.  Then search for the Nod
 
 <img width="1315" alt="Screenshot 2025-01-28 at 10 14 07 AM" src="https://github.com/user-attachments/assets/5727a93d-d18c-4e3c-9479-1ccb2acd36b5" />
 
-You be able to see details about Node-Red:
+You should be able to see details about Node-Red:
 
 <img width="1351" alt="Screenshot 2025-01-28 at 10 14 20 AM" src="https://github.com/user-attachments/assets/077b3221-e1f3-45bf-a09f-2bc5ce409785" />
 
@@ -68,7 +70,7 @@ Click on the Dependencies tab:
 
 <img width="1333" alt="Screenshot 2025-01-28 at 10 22 17 AM" src="https://github.com/user-attachments/assets/7187f6a1-125e-4eac-a56b-0223e2f22a15" />
 
-Looks like Node-Red has 13 "Dependencies." In other words Node-Red, as a application (and a browser-based one at that), has code that is "the Node-Red" code, but then also relies on code from other packages.  For example (and this might not make sense right now but...) Node-Red relies on the "express" package.   
+Looks like Node-Red has 13 "Dependencies." In other words Node-Red, as an application (and a browser-based one at that), has code that is "THE Node-Red" code, but then also relies on code from other packages.  For example (and this might not make sense right now but...) Node-Red relies on the "express" package.   
 
 Click on "express"
 
@@ -80,48 +82,50 @@ How many dependencies does Express have?  Looks like 31.  Click on that:
 
 <img width="1330" alt="Screenshot 2025-01-28 at 10 26 35 AM" src="https://github.com/user-attachments/assets/c94e7e9b-4c86-4398-a219-d702dab4c41f" />
 
-Looks like Express has 31 dependencies.  One could just keep clicking on the various package dependencies.  
+One could just keep clicking on the various package dependencies.  
 
-What this tells you is that an application like Node-Red is not just this single entity or "thing." In other words, an app where a developer or team of developers wrote ALL the code to make Node-Red work.  That is not how modern application development works.
+What this tells you is that an application like Node-Red is not just this single entity or "thing." In other words, an app where a developer or team of developers wrote ALL the code to make Node-Red work.  That's not really how modern application development works.
 
-Node-Red uses and leverages other packages, that rely on other packages, that rely on other packages...  Modern development is often more about plugging together existing code vs. writing new code.
+Node-Red uses and leverages other packages, that rely on other packages, that rely on other packages...  Modern development is often more about plugging together existing code vs. writing new code.  Need your JavsScript code to send JSON data to another system using SSH?  Somebody probably already has a well-tested and complete package out there for that.  If we use that package, it is not a dependency that our application has.  System administrators are often involved in managing application dependencies.
 
 Also remember that Node-Red is a "SERVER APP."  Yes we are running it on our laptops...but it could be deployed on a server in our datacenter or in the cloud as well (which we will eventually do).  
 
-We aren't installing an app on our phone here where we just tap-to-install... That's stuff regular people do.
+This is a very different world from installing an app on our smartphone here where we just tap-to-install... 
 
-**This is IT INFRASTRUCTURE!** 
+Regular people do that stuff. We are IT professionals.
 
-Thusly we are not regular people...
+**IT INFRASTRUCTURE!** 
 
-The applications and packages that run on IT Infrastructure are complex and have lots of DEPENDENCIES - aka - code that relies on other code.
+We are not regular people...
+
+The applications and packages that run on IT Infrastructure are complex and have lots of DEPENDENCIES.
 
 A Package Manager like NPM makes sure that when we want to install an application like Node-Red, that the package is installed along with all of it required dependencies.
 
 ## Back to Python, Jupyter, and PIP
 
-The PIP Package Manager does the same thing for the Python language:
+How we manage Jupyter is similar.  We use a Package Manager.
+
+The Python PIP Package Manager does the same thing for the Python language:
 
 [Package Installer for Python](https://pip.pypa.io/en/stable/)
 
-When Python is installed on a machine, the PIP Package Manager is usually install by default as well.
+When Python is installed on a machine, the PIP Package Manager is usually installed by default as well.
 
 Make sure you have it installed by doing the following:
-
-**MacOS**
 
 ```
 pip
 ```
 On MacOS the convention is to use "python3" to run Python programs.  Python version 2 and Python version 3 are VERY different. Version 3 was a big overhaul of the language. So much so that some Python 3 code can't run on a Python 2 interpreter and vice versa. 
 
-So, some systems had both Python 2 and 3 installed.
+So there was a time when some systems, especially UNIX, had both Python 2 and 3 installed.
 
-This was the case on the Mac up until a few releases ago (Macs includes Python by default)
+This was the case on the Mac up until a few releases ago (Macs includes Python 3 by default now)
 
 Just like you need to run "python3" and not "python" to run a Python program on a Mac - it was once necessary to you use "pip3" to run the package manager. These days you only need to use "pip"
 
-HOWEVER, there are things that can mess this up. Especially if you somehow someway installed a different version of Python on your Mac (maybe you installed Homebrew for example).
+HOWEVER, on the Mac there are things that can mess this up. Especially if you somehow someway installed another different version of Python on your Mac (maybe you installed Homebrew for example).
 
 **Consult your instructor if you see any weirdness here.**
 
@@ -139,11 +143,11 @@ If PIP is working you should get some help-text back:
 
 Now let's go to the Jupyter website:  [Jupyter](https://jupyter.org)
 
-Scroll down until you see "Jupyter Lab" (we're installing the much cooler "lab" version).
+Scroll down until you see "Jupyter Lab" (we're installing the much cooler "Lab" version).
 
 Click on "Install JupyterLab"
 
-Notice that you are not downloading anything or going to use a typical Mac or Windows installer.  Nope - Jupyter is a Python Package - and therefore you need to use PIP:
+Use the displayed command. Jupyter is a Python Package - and therefore we use PIP:
 
 <img width="1326" alt="Screenshot 2025-01-28 at 10 51 02 AM" src="https://github.com/user-attachments/assets/53c11034-704e-4075-904e-9dd0ab54dadf" />
 
@@ -169,7 +173,7 @@ You may get an error.  The errors usually contain a description about what to do
 Reach out to the instructor if you have any issues.
 
 
-Now **IMPORTANT** for this next step:  Make sure you are in your HOME DIRECTORY.
+N**IMPORTANT** for this next step:  Make sure you are in your HOME DIRECTORY.
 
 Open up a a new terminal to make sure you are in your home directory:
 
@@ -194,7 +198,7 @@ jupyter lab
 
 <img width="1172" alt="Screenshot 2025-01-28 at 11 01 03 AM" src="https://github.com/user-attachments/assets/79c801d0-f1db-4a3d-a920-4f0e1a8b0e67" />
 
-A browser window should automatically open.  Jupyter is a browser-based application as well.
+A browser window should automatically open.  Remember that Jupyter, similar to Node-Red is a browser-based application.  It runs on our laptop, but we access it via the browser.
 
 **Windows Users**, you might see this:
 
@@ -206,7 +210,7 @@ Hopefully everyone sees this:
 
 <img width="1333" alt="Screenshot 2025-01-28 at 11 14 45 AM" src="https://github.com/user-attachments/assets/f0a4834d-d65c-47c4-8898-02c207b28717" />
 
-Click on the repository you create in earlier steps that have the Python, JavaScript, and Text file and open it.
+Click on the repository/directory you created in earlier steps that have the Python, JavaScript, and Text file and open it.  Your inet4031-module2-lab2 directory/repo
 
 <img width="1320" alt="Screenshot 2025-01-28 at 11 15 57 AM" src="https://github.com/user-attachments/assets/b6b8be79-54cc-4065-91e1-7ffb433a1f9b" />
 
@@ -214,13 +218,15 @@ Open up the Text file and User Processing Python Files:
 
 <img width="1331" alt="Screenshot 2025-01-28 at 11 17 15 AM" src="https://github.com/user-attachments/assets/9fefcaf9-d749-43e7-9dba-41ad5bed97f9" />
 
+## Create a Python Notebook
+
 Let's create a "Notebook" version of our Python code.
 
 Click File, then New, new Notebook:
 
 <img width="655" alt="Screenshot 2025-01-28 at 11 17 52 AM" src="https://github.com/user-attachments/assets/2f40a582-2939-41af-aec4-09c109a98eb3" />
 
-It might ask you to select a "Kernel" - go with whatever it defaults too.
+It might ask you to select a "Kernel" - go with whatever it defaults to.
 
 <img width="1333" alt="Screenshot 2025-01-28 at 11 18 48 AM" src="https://github.com/user-attachments/assets/f48e522e-e3b6-432f-b44a-fc4860b4bfb9" />
 

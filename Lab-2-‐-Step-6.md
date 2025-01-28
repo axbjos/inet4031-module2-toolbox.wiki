@@ -6,6 +6,13 @@ JavaScript was originally designed to run inside a web browser - providing clien
 
 Now JavaScript is also a server-side language as well - implemented using NodeJS.
 
+Why are we install NodeJS?
+
+* Practice installing a programming language "runtimes" on a system. You've probably done C, Java, and/or Python before - so let's do JavaScript
+* Exposure to the most popular programming language in the world on the Web/Internet: JavaScript.
+* Might not make sense now, but it is a sneak peak at the building blocks of a "server application."
+* Need NodeJS to run a tool called "Node Red."
+
 ## Let's Install NodeJS
 
 Open a new browser window or tab and go to the following website:

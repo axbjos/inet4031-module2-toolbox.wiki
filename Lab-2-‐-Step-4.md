@@ -78,3 +78,19 @@ git status
 And you should see something like this:
 
 <img width="907" alt="Screenshot 2025-01-21 at 4 18 27 PM" src="https://github.com/user-attachments/assets/cb3ff1f3-f908-4cfe-8e13-91a1fb1bb63f" />
+
+So now all of our current changes to the local repository have been added/tracked and committed to the repo.
+
+BUT notice what the message says:
+
+```
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+```
+
+So our "local" branch of code on our laptop is good, but Git is now saying that our local branch of code is "ahead" of "origin/main" by 1 commit.
+
+What does that mean?
+
+The "origin" in this case is the repository out on GitHub.  Our local clone of the repo is has changes that the "REMOTE" repo on GitHub does not have.

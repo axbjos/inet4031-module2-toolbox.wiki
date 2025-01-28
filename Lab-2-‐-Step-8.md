@@ -12,11 +12,13 @@ BUT...they don't really use Python to write programs - they use Python to solve 
 
 The Jupyter Notebook system is a popular way to use Python for problem solving (data science, engineering, etc)
 
-We won't get much farther in this lab, than simply getting Jupyter installed. We'll do more with it in upcoming labs.
+We will get as far as getting Jupyter installed in this lab and verifying it works. Still only the 2nd week of class...let's not get too carried away yet. We'll do more with Jupyter in upcoming labs.
 
 [Jupyter Notebook](https://jupyter.org)
 
-An example of this "context" is the UMN CFANS Research Platform called GEMS:
+## Real World Example of Jupyter Notebook Use
+
+An example is the UMN CFANS Research Platform called GEMS:
 
 [CFANS GEMS](https://gems.umn.edu/services/gems-platform)
 

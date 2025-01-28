@@ -116,7 +116,7 @@ Now open a web browser and view the repository online (make sure to refresh the 
 
 So indeed our local repo has files being tracked that the remote repository does not.  We'll tackle that in Step 5.  For now do the following:
 
-## LAB 2 - STEP 4 - SUBMISSION #4
+## LAB 2 - STEP 4 - SUBMISSION ITEM #4
 
 Add screenshots similar to the two above show that the local repo has files tracked that the remote repo on GitHub does not.
 

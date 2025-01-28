@@ -8,7 +8,7 @@ The "context" here is:
 
 * Although it has many uses, in this context Node-Red is used to implement an Internet of Things (IoT) application.
 * Node-Red is a tool used by our application developers/administrators to implement/test event-driven applications.
-* Node-Red must be deployed to a dev/admin's desktop and we need to have experience with it.
+* Node-Red must be deployed to a dev/admin's desktop and as sys admins we should have experience with it too.
 * Eventually this IoT Application will need to be deployed to a server or the cloud (future lab)
 
 ## Install Node-Red
@@ -88,17 +88,25 @@ Click through the dialog boxes and accept the defaults.
 
 **"What am I looking at?"**
 
-Node Red is a Low-Code programming tool used for developing and testing "Event Driven" applications.  Many applications in the Enterprise are event driven. Events happen and an application has to respond to it.
+Node Red is a Low-Code programming tool used for developing and testing "Event Driven" applications.  Many applications in the Enterprise are event driven. Events happen and the application has to respond to them.
 
-The Internet of Things is also a good example of an event drive application.
+The Internet of Things is a good example of an event drive application.
 
 Sensors periodically send readings (temp, humidity, etc) and an application must respond and process the information.
 
-BASIC NODE-RED USE & OPERATION:
+* Events are generated
+* Data is processed
+* Data is stored
+* Data is analyzed
+* Action is taken
 
-A Node-Red "program" (referred to as a "flow") is written by dragging pre-defined code blocks from the palette on the left and then "connecting" them together.
+We're not going to get that far though, for right now let's just make sure Node-Red is running...and maybe try to understand what Node-Red is.
 
-Create a "flow" like this one.  Just simply drag an "inject node" and a "debug node" out to the palette and connect them together.
+**BASIC NODE-RED USE & OPERATION**
+
+A Node-Red "program" (referred to as a "flow") is written by dragging pre-defined code blocks from the pallet on the left, placing them on the canvas, and then "connecting" them together.
+
+Create a "flow" like this one. Just drag an "inject node" and a "debug node" out to the palette and connect them together.
 
 <img width="1335" alt="Screenshot 2025-01-27 at 8 36 27 PM" src="https://github.com/user-attachments/assets/5654fe3d-64eb-4ec4-9972-79cacb62cfbf" />
 

@@ -236,7 +236,7 @@ Since the code asks for user input - put in your response:
 
 <img width="1431" alt="Screenshot 2025-01-28 at 11 29 32 AM" src="https://github.com/user-attachments/assets/517a00cf-32d2-4560-8598-c9053e258772" />
 
-LAB 2 - STEP 8 - SUBMISSION ITEM #10
+## LAB 2 - STEP 8 - SUBMISSION ITEM #10
 
 Take a screenshot similar to the above and add it to your submission document.
 

@@ -1,19 +1,19 @@
 # Install Node-Red
 
-Let's install a popular tool called "Node Red."  A low-code programming tool, based on NodeJS, that is often used as the basis for implementing event-driven applications such as the IoT
+Let's install a popular tool called "Node-Red."  It is a "low-code programming tool", based on NodeJS (hence written in JavaScript), that is often used as the basis for implementing event-driven applications such as the IoT
 
 [Event-Driven Application Architecture](https://aws.amazon.com/event-driven-architecture/)
 
 The "context" here is:
 
-* Although it has many uses, in this context Node Red is used to implement an Internet of Things (IoT) application.
-* Node Red is a tool used by our application developers/administrators to implement/test event-driven applications.
-* Node Red must be deployed to a dev/admin's desktop and we need to have experience with it.
+* Although it has many uses, in this context Node-Red is used to implement an Internet of Things (IoT) application.
+* Node-Red is a tool used by our application developers/administrators to implement/test event-driven applications.
+* Node-Red must be deployed to a dev/admin's desktop and we need to have experience with it.
 * Eventually this IoT Application will need to be deployed to a server or the cloud (future lab)
 
 ## Install Node-Red
 
-Go to the Node Red website and click on documentation.
+Go to the Node-Red website and click on "documentation."
 
 <img width="1335" alt="Screenshot 2025-01-27 at 8 19 16 PM" src="https://github.com/user-attachments/assets/91e41692-7fc1-4ffd-a197-70fdb82ab063" />
 

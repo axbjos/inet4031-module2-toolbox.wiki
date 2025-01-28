@@ -34,5 +34,6 @@ Locate the green "<> Code" button, click it, and then make sure "HTTPS" is selec
 
 <img width="1067" alt="Screenshot 2025-01-21 at 1 26 40 PM" src="https://github.com/user-attachments/assets/94c2b19c-0b49-4e5c-bde6-65934fc4b9e4" />
 
+## LAB 2 - STEP 1 - SUBMISSION ITEM #1
 Paste this Repo URL into the Submission Document for Lab 2.
 

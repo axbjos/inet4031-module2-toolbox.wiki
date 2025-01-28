@@ -41,3 +41,86 @@ WINDOWS USERS:
 Open up a "Command Line Prompt" tab instead.
 
 <img width="1168" alt="Screenshot 2025-01-27 at 8 25 00 PM" src="https://github.com/user-attachments/assets/fefb954f-c1c2-4750-8138-30a5936ed90c" />
+
+Then run the command to install Node Red.  It should work.  If not - reach out to the instructor.
+
+<img width="1171" alt="Screenshot 2025-01-27 at 8 26 00 PM" src="https://github.com/user-attachments/assets/cb58fe96-fa1e-413d-ad32-602b1ae182a5" />
+
+**ALL USERS:**
+
+Launch the Node-Red application by typing in:
+
+```
+node-red
+```
+
+WINDOWS USERS:
+
+You will get a pop-up above allowing NodeJS through the firewall:
+
+<img width="1327" alt="Screenshot 2025-01-27 at 8 27 40 PM" src="https://github.com/user-attachments/assets/b2b47b7c-48e9-43ce-ac13-732ce5bd2690" />
+
+Click "Allow"
+
+**CYBER SECURITY FOLKS: Why do you think it is asking for this?  What's going on?**
+
+Node Red should now be running:
+
+<img width="1171" alt="Screenshot 2025-01-27 at 8 29 41 PM" src="https://github.com/user-attachments/assets/d8b19236-eda3-4379-86a8-6e1d8f343839" />
+
+**So what do you do now?**
+
+Node Red is a WEB APPLICATION.
+
+Open up a browser and navigate to http://localhost:1880
+
+You should see the Node Red UI:
+
+<img width="1329" alt="Screenshot 2025-01-27 at 8 30 54 PM" src="https://github.com/user-attachments/assets/f7db4ff8-4ea9-48a3-a5b4-9bdbf3b3a35c" />
+
+Click through the dialog boxes and accept the defaults.
+
+**"What am I looking at?"**
+
+Node Red is a Low-Code programming tool used for developing and testing "Event Driven" applications.  Many applications in the Enterprise are event driven. Events happen and an application has to respond to it.
+
+The Internet of Things is also a good example of an event drive application.
+
+Sensors periodically send readings (temp, humidity, etc) and an application must respond and process the information.
+
+BASIC NODE RED:
+
+A Node Red "program" (referred to as a "flow") is written by dragging pre-defined code blocks from the palette on the left and then "connecting" them together.
+
+Create a "flow" like this one.  Just simply drag an "inject node" and a "debug node" out to the palette and connect them together.
+
+<img width="1335" alt="Screenshot 2025-01-27 at 8 36 27 PM" src="https://github.com/user-attachments/assets/5654fe3d-64eb-4ec4-9972-79cacb62cfbf" />
+
+Deploy your new code by clicking "Deploy"
+
+Click on the "BUG" icon as shown above.  Then generate some data by clicking the button to the left of the "Inject" node:
+
+<img width="1332" alt="Screenshot 2025-01-27 at 8 38 26 PM" src="https://github.com/user-attachments/assets/b4c8097b-06d3-4950-94bc-0a414fa72a51" />
+
+
+The Inject node is set up to simply send a "Timestamp" to whatever node follows.  Which in this case is just a "Debug" node that displays what the prior node send.
+
+<img width="1330" alt="Screenshot 2025-01-27 at 8 38 38 PM" src="https://github.com/user-attachments/assets/222143f8-8aa5-4472-87f8-dfa51db4911b" />
+
+Ponder the following:
+
+* Node Red is written in JavaScript
+* It runs inside a browser
+* I had to go to http://localhost:1880 in my browser to use it
+
+LAB 2 - STEP 7 - SUBMISSION ITEM #8
+
+To the best of your abilities, armed only with the knowledge you have right now, sum up what Node Red is? Consider the following:
+
+* What is NodeJS?
+* What is Node Red?
+* What does it mean to be a "browser-based application: - but I'm not accessing the web....**I'm accessing something** running on my computer.
+
+
+
+

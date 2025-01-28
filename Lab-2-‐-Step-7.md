@@ -7,8 +7,8 @@ Let's install a popular tool called "Node Red."  A low-code programming tool, ba
 The "context" here is:
 
 * Although it has many uses, in this context Node Red is used to implement an Internet of Things (IoT) application.
-* Node Red is a tool used by application developers/administrators to implement the application.
-* Node Red is deployed to a dev/admin's desktop.
+* Node Red is a tool used by our application developers/administrators to implement/test event-driven applications.
+* Node Red must be deployed to a dev/admin's desktop and we need to have experience with it.
 * Eventually this IoT Application will need to be deployed to a server or the cloud (future lab)
 
 ## Install Node-Red

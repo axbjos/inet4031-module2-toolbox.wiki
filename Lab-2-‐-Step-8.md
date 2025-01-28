@@ -6,11 +6,13 @@ In this Step we are going to install the Jupyter Notebook system.
 
 Remember that our context for this activity is an IoT Application.  Data is collected, processed, and stored.  Once that data is no longer in motion we will need to analyze it.
 
-The data-analysis people in our fictitious context need to analyze that data.  Their preferred programming language is Python and they use a "Notebook" style of programming.
+The data-analysis people in our fictitious context need to analyze that IoT data.  Their preferred programming language is Python and they use a "Notebook" style of programming.
 
-They don't use Python to write programs - they use Python to solve problems and analyze data.  Many data analysts / data scientists prefer the "Notebook" style of code development.  This style of code development was made popular by commercially available packages such as Mathematica and MatLab.
+BUT...they don't really use Python to write programs - they use Python to solve problems and analyze data.  Many data analysts / data scientists prefer the "Notebook" style of code development.  This style of code development was made popular by commercially available packages such as Mathematica and MatLab.
 
 The Jupyter Notebook system is a popular way to use Python for problem solving (data science, engineering, etc)
+
+We won't get much farther in this lab, than simply getting Jupyter installed. We'll do more with it in upcoming labs.
 
 [Jupyter Notebook](https://jupyter.org)
 

@@ -75,14 +75,18 @@ Windows
 
 ![Screenshot 2025-01-21 155259](https://github.com/user-attachments/assets/345922a6-fd92-40b1-8eca-5f407f750ac6)
 
-Using the command line copy these two files from the inet4031-module1-introduction directory to your inet4031-module2-lab2 directory.
+Using your command line's "copy" command, copy these two files from the inet4031-module1-introduction directory to your inet4031-module2-lab2 directory.
 
-user-processing.py
-list-of-users.txt
+* user-processing.py
+* list-of-users.txt
 
-Use Web Search or AI to research how to copy these two files from one directory to the other using the command line.  On the Mac you will use the "cp" command and on Windows you will use the "copy" command (you must use the command line and these commands).
+Use Web Search or AI to research how to copy these two files from one directory to the other using the command line.  
 
-After completing the command these two files should be in the inet4031-module2-lab2 repo directory:
+** On the Mac you will use the "cp" command and on Windows you will use the "copy" command (you must use the command line and these commands). **
+
+You must use the command line!  If I see or find out you used the GUI - zero points for this assignment.
+
+After copying, the two files should be in the inet4031-module2-lab2 repo directory:
 
 <img width="900" alt="Screenshot 2025-01-21 at 3 58 47 PM" src="https://github.com/user-attachments/assets/7276f98d-727a-490c-a8c1-58a54069e537" />
 
@@ -90,7 +94,7 @@ After completing the command these two files should be in the inet4031-module2-l
 
 Submit TWO screenshots to your Submission Document.
 
-1. Screenshot(s) of the command you used to copy the files
+1. **Screenshot(s) of the copy command you used to copy the files showing that it worked**
 2. Screenshot of the output of the ls/dir command showing the two files were copied to inet4031-module2-lab2
 
 

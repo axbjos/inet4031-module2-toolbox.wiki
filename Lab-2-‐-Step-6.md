@@ -68,7 +68,7 @@ Look at what I did below to copy the user-processing.js file from the Module 1 r
 
 <img width="1180" alt="Screenshot 2025-01-27 at 8 07 20 PM" src="https://github.com/user-attachments/assets/91fd74d2-8cea-4904-9bc7-46ec9f691ee5" />
 
-LAB 2 - STEP 6 - SUBMISSION ITEM #6
+## LAB 2 - STEP 6 - SUBMISSION ITEM #6
 
 Explain what each of the commands did above and why they successfully copied the user-processing.js file from one directory to the other.
 
@@ -95,7 +95,7 @@ jaxberg@Joes-MacBook-Pro inet4031-module2-lab2 %
 
 Use directions from prior steps to commit this file to the repository and publish to your remote repo on GitHub.
 
-LAB 2 - STEP 6 - SUBMISSION ITEM #7
+## LAB 2 - STEP 6 - SUBMISSION ITEM #7
 
 Take a screenshot similar to what you see below, showing that the file was successfully published to your remote repo on GitHub.
 

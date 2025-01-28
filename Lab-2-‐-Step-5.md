@@ -114,7 +114,7 @@ Now open up a browser and access the online repo again (refresh it):
 
 Complete!
 
-LAB 2 - STEP 5 - SUBMISSION ITEM #5
+## LAB 2 - STEP 5 - SUBMISSION ITEM #5
 
 Add a screenshot of your GitHub repo in which the two added files can be seen similar to the above example.
 

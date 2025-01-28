@@ -44,4 +44,4 @@ Make sure you see the directory that was created.  When "cloning" a remote repo 
 
 ## LAB 2 - STEP 2 - SUBMISSION ITEM #2
 
-Take a screen shot similar to the above showing that you successfully cloned the repo.  The screenshot should show the output of the "git clone" command and the "ls" commands.
+Take a screen shot similar to the above showing that you successfully cloned the repo.  The screenshot should show the output of the "git clone" command and the "ls" (Mac) or "dir" (Windows) commands.

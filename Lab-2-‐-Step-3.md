@@ -41,7 +41,7 @@ The content of the README.md file is in a format called "markdown".   Use the we
 
 Now let's use the Copy command to copy a file into this directory.
 
-Locate the directory of the instructor repository you clones for Lab 1 Step 4 here:  [Lab 1 Step 4](https://github.com/axbjos/inet4031-module1-introduction/wiki/Lab-1-%E2%80%90-Step-4#clone-the-module-1-repo)
+Locate the directory of the instructor repository you cloned for Module 1 Lab 1 Step 4 here:  [Lab 1 Step 4](https://github.com/axbjos/inet4031-module1-introduction/wiki/Lab-1-%E2%80%90-Step-4#clone-the-module-1-repo)
 
 In the instructor's example below notice that both directories are in \Users\jaxberg. 
 

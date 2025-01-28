@@ -116,8 +116,7 @@ Click on the "BUG" icon as shown above.  Then generate some data by clicking the
 
 <img width="1332" alt="Screenshot 2025-01-27 at 8 38 26 PM" src="https://github.com/user-attachments/assets/b4c8097b-06d3-4950-94bc-0a414fa72a51" />
 
-
-The Inject node is set up to simply send a "Timestamp" to whatever node follows.  Which in this case is just a "Debug" node that displays what the prior node sends.  You can almost about the two "nodes" as separate functions.  Once function generates a timestamp. It sends that data to the next connected function - a "debug" function that displays the data.
+The Inject node is set up to simply send a "Timestamp" to whatever node follows.  Which in this case is just a "Debug" node that displays whatever the prior node sent.  You can think about the two "nodes" as like being separate functions.  Once function generates a timestamp. It sends that data to the next connected function - a "debug" function that displays the data.  And this was all setup by just drag-n-drop.
 
 <img width="1330" alt="Screenshot 2025-01-27 at 8 38 38 PM" src="https://github.com/user-attachments/assets/222143f8-8aa5-4472-87f8-dfa51db4911b" />
 
@@ -125,13 +124,15 @@ The Inject node is set up to simply send a "Timestamp" to whatever node follows.
 
 Ponder the following:
 
-* Node Red is written in JavaScript
-* It runs inside a browser
-* I had to go to http://localhost:1880 in my browser to use it
+* Node-Red is written in JavaScript
+* Node-Red runs inside a browser
+* You had to navigate to http://localhost:1880 in a browser to use Node-Red
+
+So we are using the browser to access an application...but that application is not on the web...it is on our laptop.
 
 ## LAB 2 - STEP 7 - SUBMISSION ITEM #8
 
-Screenshot showing Node-Red running in your web browser.  Take a screenshot of the whole browser window in which Node-Red is running.
+Screenshot showing Node-Red running in your web browser.  Take a screenshot of the whole browser window in which Node-Red is running.  It should also show your "flow" with an INJECT node and a DEBUG node.  Change the operation of the INJECT node to send something other than a timestamp - maybe a message like the ubiquitous "Hello World!"
 
 ## LAB 2 - STEP 7 - SUBMISSION ITEM #9
 
@@ -141,15 +142,13 @@ Consider the following:
 
 * What is NodeJS?
 * What is Node Red?
-* It's running in the browser - how's it doing that? I'm not access the web to run Node-Red right? How is this different from Word or VSCode?
-* What does it mean to be a "browser-based application?
+* You're accessing it via a browser, but it was installed and is running on your laptop.
+* What does it mean to be a "browser-based application? How is this different than say Word, Excel, or Spotify?
 
-We need a pro-level written paragraph here with capital letters, punctuation, full/complete sentences/thoughts, and your PROFESSIONAL insight.
+Write a **pro-level** written paragraph here with capital letters, punctuation, full/complete sentences/thoughts, and your PROFESSIONAL insight.
 
-Your peers at your job are counting on you to figure this out!
+Nowhere in your paragraph should be the words "I guess", "I'm not sure but...", "I think" or any other such language that is just going to make your boss and peers not trust you. You "guess?" I can guess too...what do you KNOW. Speak with authority based on what you know and what you researched.
 
-Nowhere in your paragraph should be the words "I guess", "I'm not sure but...", "I think" or any other such language that is just going to make your boss and peers not trust you. You "guess?" Speak with authority based on what you know and what you researched.
-
-You wanted to be an IT Professional right?
+You wanted to be an IT Professional right? Well...here we are.
 
 

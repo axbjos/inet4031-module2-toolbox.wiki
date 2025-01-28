@@ -9,9 +9,11 @@ At this point in time we:
 - Need an application to process and store the data
 - Need to be able to analyze the data
 
-For right now, let's just get some desktop tools in place to make this happen.
+In this Lab we are not going to get very far in this endeavor.  For right now we just need some more experience with GitHub and we'll get as far as getting Node-Red and Jupyter installed.
 
-We just need some tools deployed to our laptop/desktop computers so that we can build and test this application.  Deployment to our servers (and/or cloud) will happen later.
+For right now, let's just get these in place for upcoming labs.
+
+Deployment to our servers (and/or cloud) will happen in later labs as well.
 
 ## Goals
 

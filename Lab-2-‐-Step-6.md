@@ -1,17 +1,17 @@
 # Install NodeJS on Your Laptop
 
-NodeJS is an Interpreter that can run JavaScript Code on a computer.
+NodeJS is an interpreter (runtime) that can run JavaScript Code on a computer.
 
 JavaScript was originally designed to run inside a web browser - providing client-side interactivity to web pages.
 
-Now JavaScript is also a server-side language as well - implemented using NodeJS.
+Now JavaScript is also used as a general purpose language.  To run JavaScript on a computer - we need NodeJS.
 
-Why are we install NodeJS?
+Why are we installing NodeJS?
 
-* Practice installing a programming language "runtimes" on a system. You've probably done C, Java, and/or Python before - so let's do JavaScript
-* Exposure to the most popular programming language in the world on the Web/Internet: JavaScript.
+* Practice installing a programming language "runtime" on a system. You've probably worked with C, Java, and/or Python before - so let's do JavaScript. Another programming language!
+* Gain exposure to the **most popular programming language in the world*** on the Web/Internet: JavaScript.
 * Might not make sense now, but it is a sneak peak at the building blocks of a "server application."
-* Need NodeJS to run a tool called "Node Red."
+* Need NodeJS to run a tool called "Node Red" - this we are going to use for the hypothetical "IoT Application"
 
 ## Let's Install NodeJS
 

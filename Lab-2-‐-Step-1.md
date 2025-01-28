@@ -1,10 +1,8 @@
 # Step 1 - Create a New GitHub Repository
 
-Use your GitHub account to create a new repository.
+In this activity you are going to learn (or review based on experience) how to create a GitHub repository of your own.  In Lab 1 you cloned an existing instructor repository ("repo" for short).  Here you are going to create your own.
 
-## LAB 2 - STEP 1 - SUBMISSION #1
-
-Create a new Repository in your GitHub account.
+## Create a new Repository in your GitHub account.
 
 The examples below are for the instructor's account. Obviously you need to do the steps using YOUR account.
 

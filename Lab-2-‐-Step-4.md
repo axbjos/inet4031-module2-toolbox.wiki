@@ -93,7 +93,7 @@ Git is now saying that our local branch of code is "ahead" of "origin/main" by 1
 
 **What does that mean?**
 
-The "origin" in this case is the repository out on GitHub.  The repo we originally clone.  Our local clone of the repo now has changes that the "REMOTE" repo on GitHub does not have.
+The "origin" in this case is the repository out on GitHub.  The repo we originally cloned.  Our "LOCAL" clone of the repo now has changes that the "REMOTE" repo on GitHub does not have.
 
 Once again run the git status command:
 
@@ -118,7 +118,7 @@ So indeed our local repo has files being tracked that the remote repository does
 
 ## LAB 2 - STEP 4 - SUBMISSION ITEM #4
 
-Add screenshots similar to the two above show that the local repo has files tracked that the remote repo on GitHub does not.
+Add screenshots similar to the two above show that the LOCAL repo has files tracked that the REMOTE repo on GitHub does not.
 
 
 

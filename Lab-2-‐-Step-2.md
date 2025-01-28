@@ -38,4 +38,6 @@ Make sure you see the directory that was created.  When "cloning" a remote repo 
 <img width="907" alt="Screenshot 2025-01-21 at 1 41 15 PM" src="https://github.com/user-attachments/assets/8705d7a6-8eac-40e4-9fb1-67a607cf624e" />
 
 
+## LAB 2 - STEP 2 - SUBMISSION ITEM #2
+
 Take a screen shot similar to the above showing that you successfully cloned the repo.  The screenshot should show the output of the "git clone" command and the "ls" commands.

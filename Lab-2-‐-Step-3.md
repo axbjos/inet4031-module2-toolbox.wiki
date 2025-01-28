@@ -1,10 +1,12 @@
 # Step 4 - Add Files to Your Repo
 
-Add a file to your repository.
+Empty repositories are no fun. so let's add some files.
 
 ## Copy Files Into Your Repository
 
-We are going to use the command line to copy files into your newly clone repo directory.
+We are going to use the command line to copy files into your newly cloned local repo directory.
+
+Everything we are doing in this step is happening on YOUR LAPTOP.  Nothing is going on out on GitHub at this point.  We cloned the repo from GitHub and are now working on that **copy** on our laptops.
 
 Open up a terminal/command-line prompt and use the "cd" command (cd = "change directory") to navigate to the repository directory you cloned in Step 2.
 
@@ -43,9 +45,7 @@ Now let's use the Copy command to copy a file into this directory.
 
 Locate the directory of the instructor repository you cloned for Module 1 Lab 1 Step 4 here:  [Lab 1 Step 4](https://github.com/axbjos/inet4031-module1-introduction/wiki/Lab-1-%E2%80%90-Step-4#clone-the-module-1-repo)
 
-In the instructor's example below notice that both directories are in \Users\jaxberg. 
-
-Hopefully your situation is similar.  If it is not, consider cloning the Module 1 repo again - just make sure you are in the same directory where the Module 2 repo is cloned.
+In the instructor's example below notice that both directories are in \Users\jaxberg - my HOME directory.
 
 <img width="901" alt="Screenshot 2025-01-21 at 3 35 13 PM" src="https://github.com/user-attachments/assets/2fd649ee-574d-4281-b1f0-d1aa081d5a0b" />
 

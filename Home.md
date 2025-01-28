@@ -6,7 +6,9 @@ For this activity, let's pretend our "system administration context" is an Inter
 
 Data is collected such as soil temperature, soil moisture, air temperature, soil pH balance, etc.  This allows farmers and growers to make more intelligent data-driven decisions about the application of water, when to plant, fertilizer, etc.
 
-In this Lab we are not going to get very far in this endeavor.  For right now we just need some more experience with GitHub and we'll get as far as getting some applications installed on our laptops.
+Let's pretend we work for a fictitious company that perhaps sells end-to-end Agricultural IoT solutions. We have sensors, applications, platforms, and data that must all be managed and tailored to the customer.  System administration is everywhere here.
+
+In this Lab we are not going to get very far in this endeavor however.  For right now we just need some more experience with GitHub and we'll get as far as getting some applications installed on our laptops.
 
 ## Goals
 
@@ -17,6 +19,6 @@ In this Lab we are not going to get very far in this endeavor.  For right now we
 - Install the Jupyter Notebook web-based interactive code notebook system.
 - Create and ".ipynb" Python Notebook and have it read and display files.
 
-All of the above activities are very command-line focused.  You will not be "command line experts" by the end of this class, but, hopefully, you will be more at ease with using the command line.  It won't seem so mysterious.
+All of the above activities are very command-line focused.  You will not be "command line experts" by the end of this semester, but, hopefully, you will be more at ease with using the command line. We will lessen its "mystery."
 
 Please look in the right hand column of this page to see the directions for each of these above steps.

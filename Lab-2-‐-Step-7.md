@@ -4,6 +4,13 @@ Let's install a popular tool called "Node Red."  A low-code programming tool, ba
 
 [Event-Driven Application Architecture](https://aws.amazon.com/event-driven-architecture/)
 
+The "context" here is:
+
+* Although it has many uses, in this context Node Red is used to implement an Internet of Things (IoT) application.
+* Node Red is a tool used by application developers/administrators to implement the application.
+* Node Red is deployed to a dev/admin's desktop.
+* Eventually this IoT Application will need to be deployed to a server or the cloud (future lab)
+
 ## Install Node-Red
 
 Go to the Node Red website and click on documentation.

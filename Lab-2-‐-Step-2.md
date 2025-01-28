@@ -8,10 +8,14 @@ Now that you have create a new empty repository let's clone it down to your lapt
 
 1. Open a new command line prompt (terminal) on your laptop.
 
-2. Use the repo URL from Step 1 and perform the following.  Make sure that you use the URL for YOUR repo.  The below example is the instructor's link.  Your username is NOT "axbjos"
+2. Use the repo URL from Step 1 and perform the following.  
+
+**Make sure that you use the URL for YOUR repo.**  
+
+The below example is the instructor's link.  Your username is NOT "axbjos"
 
 ```
-git clone https://github.com/axbjos/inet4031-module2-lab2.git
+git clone https://github.com/<your username will be here>/inet4031-module2-lab2.git
 ```
 
 After running the git clone command you should see this.  If you don't - you did something wrong, no matter what you *think*, you did you did something wrong. Figure it out or contact the instructor.

@@ -2,6 +2,8 @@
 
 In this technical activity we are going to expand and build upon what we did in Lab 1.
 
+This Lab might seem like it is focused on "developer" or "coder" sorts of tool.  But the reality is, while that is indeed the case, we are gaining experience administering a "system" - your laptop.  This experience will help us in upcoming labs where we start working with servers.
+
 For this activity, let's pretend our "system administration context" is an Internet of Things (IoT) Application that collects "agriculture" or "greenhouse" data.  
 
 Data is collected such as soil temperature, soil moisture, air temperature, soil pH balance, etc.  This allows farmers and growers to make more intelligent data-driven decisions about the application of water, when to plant, fertilizer, etc.

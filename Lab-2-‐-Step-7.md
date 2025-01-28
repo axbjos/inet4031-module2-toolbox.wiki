@@ -30,14 +30,11 @@ Copy this command and run it:
 <img width="1281" alt="Screenshot 2025-01-27 at 8 20 52 PM" src="https://github.com/user-attachments/assets/28a53e4b-e5f0-47c3-9892-3aee6af8e214" />
 
 
-MAC USERS:
-
-The command should run as-is just fine.
+MAC USERS: The command should run as-is just fine.
 
 
-WINDOWS USERS:
+WINDOWS USERS:  You will get errors.
 
-You will get errors.
 
 First, "sudo" is a UNIX system only thing for running commands as "root."
 

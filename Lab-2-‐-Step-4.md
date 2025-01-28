@@ -34,20 +34,14 @@ git add .
 
 Make sure you type in **"git add ."**  The "." or DOT is important.  That is Git's "wildcard character."  
 
-So we could run git add two times - one for each file:
+We could've run git add two times - one for each file like this:
 
 ```
 git add user-processing.y
 git add list-of-users.txt
 ```
 
-**OR**
-
-Use the wildcard - which will add all untracked files to the local repo.
-
-```
-git add .
-```
+BUT "git add ." will add all untracked changes with one command.
 
 After typing in "git add ." you won't see anything happen.  So run a "git status" to see what did happen:
 

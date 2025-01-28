@@ -94,9 +94,9 @@ The Internet of Things is also a good example of an event drive application.
 
 Sensors periodically send readings (temp, humidity, etc) and an application must respond and process the information.
 
-BASIC NODE RED:
+BASIC NODE-RED USE & OPERATION:
 
-A Node Red "program" (referred to as a "flow") is written by dragging pre-defined code blocks from the palette on the left and then "connecting" them together.
+A Node-Red "program" (referred to as a "flow") is written by dragging pre-defined code blocks from the palette on the left and then "connecting" them together.
 
 Create a "flow" like this one.  Just simply drag an "inject node" and a "debug node" out to the palette and connect them together.
 
@@ -121,12 +121,25 @@ Ponder the following:
 
 ## LAB 2 - STEP 7 - SUBMISSION ITEM #8
 
-To the best of your abilities, armed only with the knowledge you have right now, sum up what Node Red is? Consider the following:
+Screenshot showing Node-Red running in your web browser.  Take a screenshot of the whole browser window in which Node-Red is running.
+
+## LAB 2 - STEP 7 - SUBMISSION ITEM #9
+
+To the best of your abilities, armed only with the knowledge you have right now, sum up what Node Red is. What the heck is going on here? 
+
+Consider the following:
 
 * What is NodeJS?
 * What is Node Red?
-* What does it mean to be a "browser-based application: - but I'm not accessing the web....**I'm accessing something** running on my computer.
+* It's running in the browser - how's it doing that? I'm not access the web to run Node-Red right? How is this different from Word or VSCode?
+* What does it mean to be a "browser-based application?
 
+We need a pro-level written paragraph here with capital letters, punctuation, full/complete sentences/thoughts, and your PROFESSIONAL insight.
 
+Your peers at your job are counting on you to figure this out!
+
+Nowhere in your paragraph should be the words "I guess", "I'm not sure but...", "I think" or any other such language that is just going to make your boss and peers not trust you. You "guess?" Speak with authority based on what you know and what you researched.
+
+You wanted to be an IT Professional right?
 
 

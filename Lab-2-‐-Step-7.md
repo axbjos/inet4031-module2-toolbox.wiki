@@ -1,6 +1,8 @@
 # Install Node-Red
 
-Let's install a popular tool called "Node Red."  A low-code programming tool, based on NodeJS, that is often used as the basis for implementing event-driven application such as the IoT
+Let's install a popular tool called "Node Red."  A low-code programming tool, based on NodeJS, that is often used as the basis for implementing event-driven applications such as the IoT
+
+[Event-Driven Application Architecture](https://aws.amazon.com/event-driven-architecture/)
 
 ## Install Node-Red
 

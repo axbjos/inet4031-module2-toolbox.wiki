@@ -117,9 +117,11 @@ Click on the "BUG" icon as shown above.  Then generate some data by clicking the
 <img width="1332" alt="Screenshot 2025-01-27 at 8 38 26 PM" src="https://github.com/user-attachments/assets/b4c8097b-06d3-4950-94bc-0a414fa72a51" />
 
 
-The Inject node is set up to simply send a "Timestamp" to whatever node follows.  Which in this case is just a "Debug" node that displays what the prior node send.
+The Inject node is set up to simply send a "Timestamp" to whatever node follows.  Which in this case is just a "Debug" node that displays what the prior node sends.  You can almost about the two "nodes" as separate functions.  Once function generates a timestamp. It sends that data to the next connected function - a "debug" function that displays the data.
 
 <img width="1330" alt="Screenshot 2025-01-27 at 8 38 38 PM" src="https://github.com/user-attachments/assets/222143f8-8aa5-4472-87f8-dfa51db4911b" />
+
+**TIME TO PONDER**
 
 Ponder the following:
 

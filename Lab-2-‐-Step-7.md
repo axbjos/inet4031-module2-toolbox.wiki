@@ -113,7 +113,7 @@ Ponder the following:
 * It runs inside a browser
 * I had to go to http://localhost:1880 in my browser to use it
 
-LAB 2 - STEP 7 - SUBMISSION ITEM #8
+## LAB 2 - STEP 7 - SUBMISSION ITEM #8
 
 To the best of your abilities, armed only with the knowledge you have right now, sum up what Node Red is? Consider the following:
 

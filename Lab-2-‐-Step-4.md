@@ -4,7 +4,7 @@ We've copied some files to our Module 2 repo - now let's have Git track them.
 
 ## Have Git Track the Changes
 
-In Step 3 we added two files to your repository.  The user-processing.py file and the list-of-users.txt file.
+In Step 3 we added two files to your repository:  The user-processing.py file and the list-of-users.txt file.
 
 Even though it seems like the inet4031-module2-lab2 directory is just a directory - remember it was created by Git - so it has "special powers" of a sort.
 

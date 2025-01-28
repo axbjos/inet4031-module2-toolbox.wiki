@@ -112,7 +112,7 @@ Now open up a browser and access the online repo again (refresh it):
 
 <img width="1735" alt="Screenshot 2025-01-27 at 7 20 11 PM" src="https://github.com/user-attachments/assets/e1ad0dc6-c0a3-4736-ab60-735020c74550" />
 
-Complete!
+Complete! You should see that the two files were pushed out to the remote repo on GitHub.
 
 ## LAB 2 - STEP 5 - SUBMISSION ITEM #5
 

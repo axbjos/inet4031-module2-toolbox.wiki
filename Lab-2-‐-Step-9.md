@@ -29,7 +29,7 @@ Now do the same commands you did in earlier steps to add, commit, and push the u
 
 Use your username and access token.
 
-LAB 2 - STEP 9 - SUBMISSION ITEM #11
+## LAB 2 - STEP 9 - SUBMISSION ITEM #11
 
 Add a screenshot of your GitHub repo online showing that the new file was pushed out to the repo.
 

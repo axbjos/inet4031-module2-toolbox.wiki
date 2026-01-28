@@ -173,7 +173,7 @@ You may get an error.  The errors usually contain a description about what to do
 Reach out to the instructor if you have any issues.
 
 
-N**IMPORTANT** for this next step:  Make sure you are in your HOME DIRECTORY.
+**IMPORTANT** for this next step:  Make sure you are in your HOME DIRECTORY.
 
 Open up a a new terminal to make sure you are in your home directory:
 

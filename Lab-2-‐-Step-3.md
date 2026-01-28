@@ -1,4 +1,4 @@
-# Step 4 - Add Files to Your Repo
+# Step 3- Add Files to Your Repo
 
 Empty repositories are no fun. so let's add some files.
 
